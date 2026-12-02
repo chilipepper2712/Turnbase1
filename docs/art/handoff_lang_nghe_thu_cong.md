@@ -5,14 +5,15 @@ Art direction lấy từ trailer game *Chiến Địa Doodle*: sheet nhân vật
 
 ---
 
-## 0. Chưa chốt (phải trả lời trước khi viết kịch bản)
+## 0. Đã chốt
 
-1. **Trào phúng nhắm vào ai.** Có hai hướng, và chúng cho ra hai bộ nhân vật khác nhau:
-   - (A) Cười dân làng: những người cố chấp làm tay mọi thứ, chậm và khổ một cách vô lý.
-   - (B) Cười thời đại: nhìn bằng con mắt hoài cổ một thế giới mà ai cũng đã quên cách tự làm.
-   - Bản handoff này để ngỏ chỗ đó. Phần phong cách (mục 1 đến 4) dùng được cho cả hai hướng. Phần nhân vật (mục 5) là đề xuất.
-2. **Phim làm bằng AI.** Các khung hình mang chất "vẽ tay bằng gouache" thực ra do model sinh ra. Đây có thể là cú đấm cuối của phim (ví dụ một credit kiểu "100% thủ công\*"), hoặc là chỗ khán giả quay lại chửi. Phải chọn rõ một trong hai, đừng để nó tự xảy ra.
-3. **Có gắn tên game không.** Nếu đăng kèm thương hiệu Chiến Địa Doodle lên itch, nhớ rằng cộng đồng ở đó phần lớn là họa sĩ và dev indie. Hướng (A) dễ bị đọc thành chế giễu chính họ.
+- **Đối tượng trào phúng:** cười thời đại, và tác giả tự cười mình. Nhân vật chính là người đã thắng nhờ tự tay làm nhiều hơn người khác suốt một thời gian dài, rồi chứng kiến lợi thế đó mất giá.
+- **Giọng:** nhân vật chính **giỏi thật và đúng thật**. Tay nghề của ông không bị bôi xấu. Cái buồn cười là sự giỏi đó không còn ai cần. Nếu vẽ ông thành kẻ ngốc thì phim thành chế giễu người làm tay, sai ý.
+- **Phim làm bằng AI** bởi chính người cổ vũ làm tay: đây là cú tự giễu, nên nói thẳng ra ở cuối phim (ví dụ credit "100% thủ công\*") chứ đừng giấu.
+- **Nơi đăng:** blog cá nhân, không gắn tên game.
+
+## Còn mở
+- Nhân vật chính có mang nét mặt hay dấu hiệu nhận ra tác giả không (kiểu tóc, kính, một món đồ quen thuộc). Tác giả tự quyết, prompt dưới để mặt chung chung.
 
 ---
 
@@ -73,24 +74,24 @@ Phải cầm thứ gì đó thì cầm đồ nghề thật: bút lông, dao kh�
 
 - **Nền:** nâu đất, nâu sồng, chàm bạc, lục xám, trắng ngà giấy dó.
 - **Màu nhấn của cả phim (đề xuất):** **đỏ son của mực dấu**. Nó gắn với chữ ký và chứng nhận "làm tay", và hợp với luật một màu nhấn.
-- Nhân vật phản diện hoặc yếu tố "ngoại lai" (nếu có) có thể dùng một màu nhấn lạnh tương phản, ví dụ xanh lục nhạt như lửa ma của âm binh. Màu này **không được xuất hiện trên dân làng**.
+- Nếu cần một tín hiệu cho "thời đại" (thứ tự xuất hiện sẵn), dùng một màu lạnh tương phản, ví dụ xanh lục nhạt. Màu này **không được xuất hiện trên dân làng**.
 
 ---
 
-## 5. Nhân vật (đề xuất, phụ thuộc câu hỏi 0.1)
+## 5. Nhân vật
 
 Ngôn ngữ tạo hình chung: dân làng là **người lao động có thân hình anh hùng**, vai to, cẳng tay to, tay chai, có sẹo nghề (bỏng lò, đứt dao). Mặt nghiêm và tự hào. Không ai cười toe toét. Họ không biết mình buồn cười.
 
 | Vai | Tạo hình | Màu nhấn |
 |---|---|---|
-| **Cụ đồ code** (trưởng làng nghề code tay) | Ông già gầy, cao, râu dài bạc, khăn xếp đen, áo the nâu, kính đồng mắt tròn, tay cầm dao khắc thẻ tre, cuộn thẻ tre dài kéo lê sau lưng | đỏ son (dấu triện đeo hông) |
-| **Thợ vẽ tay** | Phụ nữ trung niên, vai to, khăn mỏ quạ, yếm nâu, tay áo xắn, ngón tay dính màu, cắm năm cây bút lông sau tai | chàm (vệt màu trên tay) |
-| **Thợ design** | Đàn ông trẻ gầy, mắt thâm, tóc búi lệch, đeo tấm thước gỗ và bộ khuôn in gỗ trên lưng như mai rùa | vàng nghệ (dây buộc khuôn) |
-| **Học việc** | Cậu bé mười mấy tuổi, chân đất, áo nâu vá, gánh hai bó thẻ tre nặng gấp đôi người | không có, toàn tông nền |
+| **Nghệ nhân** (nhân vật chính, người làm được mọi nghề) | Đàn ông trung niên, vai to, cẳng tay chai và đầy sẹo nghề (bỏng lò, vết dao). Mặc áo nâu sồng xắn tay, khăn quấn đầu. Đeo trên người đồ nghề của mọi nghề: dao khắc thẻ tre, bút lông cắm sau tai, thước gỗ, bộ khuôn in gỗ sau lưng. Đứng thẳng, tự hào, mắt quầng vì thức đêm | đỏ son (con dấu riêng đeo ở cổ, đóng lên mọi thứ ông làm) |
+| **Cụ đồ code** (thầy cũ của nghệ nhân) | Ông già gầy, cao, râu dài bạc, khăn xếp đen, áo the nâu, kính đồng mắt tròn, cuộn thẻ tre dài kéo lê sau lưng | không có, toàn tông nền |
+| **Thợ vẽ tay** (bạn cùng nghề, đã bỏ nghề) | Phụ nữ trung niên, khăn mỏ quạ, yếm nâu, tay áo xắn, ngón tay còn dính màu cũ | chàm (vệt màu cũ trên tay) |
+| **Học việc** | Cậu bé mười mấy tuổi, chân đất, áo nâu vá, gánh hai bó thẻ tre nặng gấp đôi người | không có |
 | **Người chạy trạm** (giao file) | Thanh niên chân dài, quấn xà cạp, cõng tráp gỗ sơn then có khóa đồng | đỏ son (niêm phong trên tráp) |
-| **Kẻ lạ** (chỉ dùng nếu theo hướng A) | Lữ khách mặc áo choàng sạch tinh, không một vết bẩn, tay không cầm gì, mọi thứ quanh hắn tự hoàn thành | xanh lục nhạt lạnh |
 
-Đừng cho kẻ lạ cầm điện thoại, laptop hay logo của bất kỳ công ty AI thật nào. Hắn đáng sợ hơn khi "không làm gì mà mọi thứ vẫn xong".
+**Thời đại không có mặt người.** Không có nhân vật phản diện, không có máy móc. Thời đại hiện ra qua bối cảnh: ví dụ những thứ trước kia phải chờ nghệ nhân thì nay đã có sẵn ở khắp nơi mà không ai biết từ đâu ra. Vẽ nó thành một kẻ lạ thì phim thành chuyện "người tốt đấu kẻ xấu", mất phần tự cười.
+Không đưa điện thoại, laptop hay logo công ty AI thật nào vào khung hình.
 
 ---
 
@@ -104,9 +105,9 @@ Model đã dùng: `gpt_image_2_6`, 16:9, quality high. Keyframe cho video dùng 
 Character model sheet, one large heroic full-body view on the left, a row of three smaller full-body views on the right showing front, side profile and back, three head-and-shoulders expression studies (neutral, proud, exhausted) and one close-up of the hands and craft tool detail, identical original character in every view, single character only, off-white paper background with a soft ground shadow under the feet, professional character sheet presentation,
 ```
 
-**NHÂN VẬT** (ví dụ: cụ đồ code)
+**NHÂN VẬT** (ví dụ: nghệ nhân, nhân vật chính)
 ```
-a Vietnamese medieval village master craftsman inspired loosely by the Dinh and Tran dynasties, tall gaunt old man with a long thin white beard, black folded turban (khan xep), long brown gauze robe, small round brass-rimmed spectacles, calloused ink-stained hands, holding a small carving knife, a long scroll of bamboo slips bound with hemp cord trailing behind him on the ground, a red cinnabar seal hanging at his hip, proud solemn expression, accent color: cinnabar red seal,
+a Vietnamese medieval village master craftsman inspired loosely by the Dinh and Tran dynasties, a man in his forties with broad shoulders and heavy calloused forearms covered in old craft scars and small burn marks, tired shadowed eyes, short stubble, brown cloth head wrap, rough brown peasant shirt with rolled-up sleeves and dark trousers, barefoot, carrying the tools of every craft at once: a small bamboo-carving knife at his belt, two calligraphy brushes tucked behind his ear, a straight wooden ruler, a stack of carved woodblock printing stamps strapped to his back, a red cinnabar seal hanging on a cord around his neck, standing upright and proud, accent color: cinnabar red seal,
 ```
 
 **PHONG CÁCH**
